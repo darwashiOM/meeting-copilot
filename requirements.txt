@@ -1,0 +1,5 @@
+anthropic
+faster-whisper
+sounddevice
+numpy
+pynput
